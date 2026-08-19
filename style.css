@@ -328,8 +328,8 @@ section .button button{
     outline: none;
     padding: 8px 16px;
     border-radius: 6px;
-    font-size: ;
-    font-weight: ;
+    font-size: 12px;
+    font-weight: 500;
     background: #e12a2a;
     color: #fff;
     border: none;
@@ -482,7 +482,7 @@ footer .text span a:hover{
     font-size: 18px;
     border-radius: 6px;
     box-shadow: rgba(0,0,0,0.15);
-    display: none;
+    
 }
 
 
@@ -603,4 +603,33 @@ footer .text span a:hover{
         font-size: 50px;
         color:#e12a2a;
     }
+}
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+#contactForm textarea {
+    height: 80px;
+    resize: none;
+}
+
+#contactForm button {
+    width: 150px;
+    height: 40px;
+}
+
+#formMessage {
+    color: white;
+    margin-top: 10px;
 }
